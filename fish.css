@@ -1,0 +1,17 @@
+.fish-header {
+    background-color:seagreen;
+}
+
+.quick-link-fish {
+background-color: aquamarine;
+display: flex;
+}
+
+.fish-footer {
+background-color:lightgreen;
+    }
+
+.main-about-fish {
+    display: flex;
+    background-color:darkturquoise;
+     }
